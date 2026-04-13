@@ -1,0 +1,27 @@
+# ============================================================
+# Voice AI Agent — Dependencies
+# ============================================================
+
+# --- UI ---
+streamlit>=1.40.0
+
+# --- Speech-to-Text (Local) ---
+openai-whisper>=20240930
+
+# --- LLM Providers ---
+ollama>=0.4.0
+groq>=0.13.0
+
+# --- Audio Processing ---
+pydub>=0.25.1
+
+# --- Configuration ---
+pyyaml>=6.0.1
+python-dotenv>=1.0.1
+
+# --- Data Validation ---
+pydantic>=2.9.0
+
+# --- Deep Learning Backend (Whisper) ---
+torch>=2.0.0
+torchaudio>=2.0.0

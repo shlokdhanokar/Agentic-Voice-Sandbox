@@ -1,0 +1,29 @@
+# ============================================================
+# Voice AI Agent — Configuration
+# ============================================================
+
+stt:
+  # Provider: "local" (openai-whisper) | "groq" (API)
+  provider: "groq"
+  local_model: "base"                     # whisper model: tiny, base, small, medium, large
+  groq_model: "whisper-large-v3-turbo"    # Groq whisper model
+
+llm:
+  # Provider: "ollama" (local) | "groq" (API)
+  provider: "groq"
+  ollama_model: "llama3.2"
+  groq_model: "llama-3.3-70b-versatile"
+  temperature: 0.0
+
+paths:
+  output_dir: "./output"
+
+features:
+  human_in_the_loop: true
+  session_memory: true
+  compound_commands: true
+  latency_tracking: true
+
+logging:
+  level: "INFO"
+  log_file: "voice_agent.log"
