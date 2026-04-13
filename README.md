@@ -269,17 +269,7 @@ voice-ai-agent/
 - **Pipeline Tracing**: Full request lifecycle visible in logs and UI
 - **Latency Tracking**: Per-stage timing displayed in UI sidebar and results
 
----
 
-## 🎥 Video Demo Checklist
-
-When recording your 2-3 minute demo video, cover:
-
-1. **Show the UI** — walkthrough of all sections
-2. **General Chat intent** — ask a question, show pipeline results
-3. **Code Generation intent** — request code, show file in `output/`
-4. **File Creation intent** — create a file, show human-in-the-loop confirmation
-5. **Show logs and latency metrics** in sidebar
 
 ---
 
